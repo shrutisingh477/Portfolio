@@ -2,21 +2,22 @@ A modern and responsive personal portfolio website built to showcase my skills, 
 
 🚀 Features
 
-. Responsive design for all devices
+* Responsive design for all devices
 
-. Modern and clean user interface
+* Modern and clean user interface
 
-. About Me section
+* About Me section
 
-. Skills showcase
+* Skills showcase
 
-. Projects section
+* Projects section
 
-. Contact section
+* Contact section
 
-. Smooth navigation
+* Smooth navigation
 
-. Interactive animations
+* Interactive animations
+
 
 🛠️ Tech Stack
 
